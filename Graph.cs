@@ -1,3 +1,5 @@
+/// https://github.com/Fraljimetry/Fraljiculator
+
 using System.Drawing.Imaging;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
